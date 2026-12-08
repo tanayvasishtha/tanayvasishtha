@@ -6,10 +6,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://x.com/TanayVasishtha"><img src="https://avatars.githubusercontent.com/u/129007294?v=4" width="112" height="112" alt="Tanay Vasishtha"></a>
-</p>
-
 <h1 align="center">Tanay Vasishtha</h1>
 
 <p align="center"><strong>I build agents and tools for finance, healthcare and safety.</strong></p>
@@ -36,34 +32,34 @@ Every project below has a demo you can run or watch, a script that produces its 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/tanayvasishtha/provenance"><img src="https://raw.githubusercontent.com/tanayvasishtha/provenance/main/docs/check.png" alt="Provenance checking cisplatin against carboplatin"></a>
+      <a href="https://github.com/tanayvasishtha/provenance"><img src="assets/gallery/provenance.png" alt="Provenance checking cisplatin against carboplatin"></a>
       <br><strong><a href="https://github.com/tanayvasishtha/provenance">Provenance</a></strong>
       <br><sub>Checks whether a drug-shortage substitute comes out of the same plant as the drug that ran out. FalkorDB graph of FDA records.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/tanayvasishtha/farm-emergency-line"><img src="https://raw.githubusercontent.com/tanayvasishtha/farm-emergency-line/main/docs/hero.png" alt="Farm Emergency Line start screen in Marathi"></a>
+      <a href="https://github.com/tanayvasishtha/farm-emergency-line"><img src="assets/gallery/farm-emergency-line.png" alt="Farm Emergency Line start screen in Marathi"></a>
       <br><strong><a href="https://github.com/tanayvasishtha/farm-emergency-line">Farm Emergency Line</a></strong>
       <br><sub>Voice first aid in Marathi, Hindi and Kannada, with the nearest government hospital that can treat it.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/tanayvasishtha/Sidework"><img src="https://raw.githubusercontent.com/tanayvasishtha/Sidework/main/docs/hero.png" alt="Sidework tip pool screen for one shift"></a>
+      <a href="https://github.com/tanayvasishtha/Sidework"><img src="assets/gallery/sidework.png" alt="Sidework tip pool screen for one shift"></a>
       <br><strong><a href="https://github.com/tanayvasishtha/Sidework">Sidework</a></strong>
       <br><sub>Splits a restaurant tip pool under federal tip law and pays staff the same night with PayPal Payouts.</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/tanayvasishtha/Relisted"><img src="https://raw.githubusercontent.com/tanayvasishtha/Relisted/main/docs-img/hero.png" alt="Relisted home page showing a recall photo beside matched store listings"></a>
+      <a href="https://github.com/tanayvasishtha/Relisted"><img src="assets/gallery/relisted.png" alt="Relisted home page showing a recall photo beside matched store listings"></a>
       <br><strong><a href="https://github.com/tanayvasishtha/Relisted">Relisted</a></strong>
       <br><sub>Finds US-recalled products still on sale by running the recall photo through Google Lens.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/tanayvasishtha/Onhand-G2"><img src="https://raw.githubusercontent.com/tanayvasishtha/Onhand-G2/main/docs/lens.png" alt="Six Onhand lens screens on Even Realities G2"></a>
+      <a href="https://github.com/tanayvasishtha/Onhand-G2"><img src="assets/gallery/onhand-g2.png" alt="Six Onhand lens screens on Even Realities G2"></a>
       <br><strong><a href="https://github.com/tanayvasishtha/Onhand-G2">Onhand</a></strong>
       <br><sub>A Google Sheet on Even Realities G2 glasses. Ask by voice in a client meeting, see the closest rows.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/tanayvasishtha/waterline"><img src="https://raw.githubusercontent.com/tanayvasishtha/waterline/main/shots/final_hancock_all_1440.png" alt="Waterline dashboard over held-out river camera windows"></a>
+      <a href="https://github.com/tanayvasishtha/waterline"><img src="assets/gallery/waterline.png" alt="Waterline dashboard over held-out river camera windows"></a>
       <br><strong><a href="https://github.com/tanayvasishtha/waterline">Waterline</a></strong>
       <br><sub>Reads river gauges from USGS cameras with OpenCV 5 and flags when the official sensor drifts.</sub>
     </td>
