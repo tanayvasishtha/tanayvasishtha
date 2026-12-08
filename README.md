@@ -1,24 +1,26 @@
-# About Me:
-I'm a Computer Science Engineering student at KIIT University with expertise in AI/ML, Blockchain technology, and Software Development. Passionate about exploring the intersection of technology and society, I leverage my technical knowledge and creative approach to develop innovative solutions that make a positive impact.<br><br>Currently in my fourth year of B.Tech (2022-2026), I maintain an 8.6 GPA while actively pursuing research, internships, and leadership opportunities. I balance my technical development with creative pursuits like graphic design, video editing, and photography.
+### Hi, I'm Tanay
 
+I build software for work where a wrong answer costs something: payments, drug shortages, emergency first aid. Each project ships with a live demo, an evaluation script, and a README that says where it falls short.
 
-## Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tanayvx) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tanayvasishtha) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/TanayVasishtha) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@TanayVasishtha) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tanayvasishtha@gmail.com) 
+Currently at [FieldAssist](https://www.fieldassist.com). B.Tech CSE, KIIT, 2026.
 
-# GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=tanayvasishtha&theme=aura&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=tanayvasishtha&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tanayvasishtha&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### Selected work
 
+| Project | What it does | Result |
+|---|---|---|
+| [**Provenance**](https://github.com/tanayvasishtha/provenance) | When a drug runs short, checks whether the substitute a pharmacist picks is made in the same plant, using a graph of FDA records. | For 14 of 18 drugs in shortage, the substitute with the most similar label shares a plant with the original. [Demo](https://youtu.be/jQsp9cDahSg) |
+| [**Reckon**](https://github.com/tanayvasishtha/Reckon) | Reviews duplicate-payment alerts before a payment run and dismisses the false ones with evidence, so finance teams read a short queue instead of thousands. | Precision 0.40 → 0.72 against a rules-only baseline on the same public ledgers. [Devpost](https://devpost.com/software/reckon) |
+| [**Farm Emergency Line**](https://github.com/tanayvasishtha/farm-emergency-line) | Voice first aid for rural Maharashtra. Say what happened in Marathi, Hindi or Kannada and hear what to do, plus the nearest hospital that can treat it. | Covers 15 emergencies. Medical text is fixed from national guidelines; no model writes advice. [Live](https://farm-emergency-line.onrender.com) · [Demo](https://youtu.be/FuI7I5Y7Hdk) |
+| [**Porch Ledger**](https://github.com/tanayvasishtha/porch-ledger) | Turns Ring doorbell events into visits you can read on Fire TV. Strands agents on Amazon Bedrock, MCP, AWS SAM. | About 60% fewer notifications than alerting on every event, across 1,200 scripted scenarios. Opened an [upstream pull request](https://github.com/AmazonAppDev/ring-api-helloworld/pull/42) with a tested example for the Ring API sample. |
+| [**Sidework**](https://github.com/tanayvasishtha/Sidework) | Splits a restaurant tip pool under federal tip law and pays staff the same night with PayPal Payouts. An agent proposes the split; a rules engine checks it to the cent. | [Live](https://sidework-0i01.onrender.com) |
+| [**Relisted**](https://github.com/tanayvasishtha/Relisted) | Finds US-recalled products still on sale by running the recall photo through Google Lens. | 1,716 store listings on 453 stores across 44 recalls. [Live](https://tanayvasishtha.github.io/Relisted/) |
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
----
-[![](https://visitcount.itsvg.in/api?id=tanayvasishtha&icon=3&color=0)](https://visitcount.itsvg.in)
+More: [Onhand](https://github.com/tanayvasishtha/Onhand-G2) (a Google Sheet queried by voice on Even Realities G2 glasses), [Waterline](https://github.com/tanayvasishtha/waterline) (reads river gauges from USGS cameras with OpenCV 5 and flags sensor drift), [Bowdle](https://github.com/tanayvasishtha/Bowdle) (multiplayer browser bow shooter), [FileGizmo](https://filegizmo.com) (PDF and image tools that run in the browser, no uploads).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanayvasishtha/tanayvasishtha/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanayvasishtha/tanayvasishtha/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tanayvasishtha/tanayvasishtha/output/github-snake.svg" />
-</picture>
+### Stack
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Python, TypeScript, React, FastAPI, Node. AWS (Lambda, Bedrock, DynamoDB), OpenAI API, OpenCV, FalkorDB, Postgres.
+
+### Elsewhere
+
+[X](https://x.com/TanayVasishtha) · [LinkedIn](https://linkedin.com/in/tanayvasishtha) · [YouTube](https://youtube.com/@TanayVasishtha) · tanayvasishtha@gmail.com
