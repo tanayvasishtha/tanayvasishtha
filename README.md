@@ -1,8 +1,10 @@
-### Hi, I'm Tanay
+# Tanay Vasishtha
 
-I build software for work where a wrong answer costs something: payments, drug shortages, emergency first aid. Each project ships with a live demo, an evaluation script, and a README that says where it falls short.
+**Independent AI builder.** I ship agents and tools for problems where a wrong answer costs money or a life: duplicate payments, drug shortages, snakebite first aid at 2am in a village.
 
-Currently at [FieldAssist](https://www.fieldassist.com). B.Tech CSE, KIIT, 2026.
+Every project below has a demo you can run or watch, an eval script, and a README that shows the numbers, including where it falls short.
+
+21 · India · building in public on [X](https://x.com/TanayVasishtha)
 
 ### Selected work
 
