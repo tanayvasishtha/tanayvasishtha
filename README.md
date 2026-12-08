@@ -1,6 +1,6 @@
 # Tanay Vasishtha
 
-**Independent AI builder.** I ship agents and tools for problems where a wrong answer costs money or a life: duplicate payments, drug shortages, snakebite first aid at 2am in a village.
+**Independent AI builder.** I build agents and tools for finance, healthcare and safety.
 
 Every project below has a demo you can run or watch, an eval script, and a README that shows the numbers, including where it falls short.
 
