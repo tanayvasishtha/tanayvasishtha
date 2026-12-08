@@ -1,28 +1,168 @@
-# Tanay Vasishtha
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build agents and tools for finance, healthcare and safety. ls shipped: provenance, reckon, farm-emergency-line, porch-ledger, sidework, relisted, onhand, waterline. cat results.txt: Reckon precision 0.40 to 0.72; Relisted found 1,716 listings of recalled products on 453 stores; Provenance, 14 of 18 similar-label substitutes share a plant with the drug in shortage; Farm Emergency Line, 15 emergencies in 3 languages.">
+  </picture>
+</p>
 
-I build agents and tools for finance, healthcare and safety.
+<p align="center">
+  <a href="https://x.com/TanayVasishtha"><img src="https://avatars.githubusercontent.com/u/129007294?v=4" width="112" height="112" alt="Tanay Vasishtha"></a>
+</p>
 
-Every project below has a demo you can run or watch, an eval script, and a README that shows the numbers, including where it falls short.
+<h1 align="center">Tanay Vasishtha</h1>
 
-21 · India · building in public on [X](https://x.com/TanayVasishtha)
+<p align="center"><strong>I build agents and tools for finance, healthcare and safety.</strong></p>
 
-### Selected work
+<p align="center">
+  AI agents · Payments · Health tech · Computer vision · Browser games
+</p>
+
+<p align="center">
+  <a href="https://x.com/TanayVasishtha"><img src="https://img.shields.io/badge/Follow-%40TanayVasishtha-111111?style=flat-square&logo=x&logoColor=white" alt="Follow @TanayVasishtha on X"></a>
+  <a href="https://linkedin.com/in/tanayvasishtha"><img src="https://img.shields.io/badge/LinkedIn-tanayvasishtha-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://youtube.com/@TanayVasishtha"><img src="https://img.shields.io/badge/YouTube-demos-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://github.com/tanayvasishtha?tab=repositories"><img src="https://img.shields.io/badge/Explore-all_projects-238636?style=flat-square&logo=github&logoColor=white" alt="All repositories"></a>
+</p>
+
+---
+
+Most of what I build starts from public data nobody has joined up yet: FDA plant records, recall notices, published payment ledgers, river cameras, doorbell events. I turn it into something a person can act on, then measure whether it works.
+
+Every project below has a demo you can run or watch, a script that produces its numbers, and a README that says where it falls short.
+
+## See it running
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/tanayvasishtha/provenance"><img src="https://raw.githubusercontent.com/tanayvasishtha/provenance/main/docs/check.png" alt="Provenance checking cisplatin against carboplatin"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/provenance">Provenance</a></strong>
+      <br><sub>Checks whether a drug-shortage substitute comes out of the same plant as the drug that ran out. FalkorDB graph of FDA records.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/tanayvasishtha/farm-emergency-line"><img src="https://raw.githubusercontent.com/tanayvasishtha/farm-emergency-line/main/docs/hero.png" alt="Farm Emergency Line start screen in Marathi"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/farm-emergency-line">Farm Emergency Line</a></strong>
+      <br><sub>Voice first aid in Marathi, Hindi and Kannada, with the nearest government hospital that can treat it.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/tanayvasishtha/Sidework"><img src="https://raw.githubusercontent.com/tanayvasishtha/Sidework/main/docs/hero.png" alt="Sidework tip pool screen for one shift"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/Sidework">Sidework</a></strong>
+      <br><sub>Splits a restaurant tip pool under federal tip law and pays staff the same night with PayPal Payouts.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/tanayvasishtha/Relisted"><img src="https://raw.githubusercontent.com/tanayvasishtha/Relisted/main/docs-img/hero.png" alt="Relisted home page showing a recall photo beside matched store listings"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/Relisted">Relisted</a></strong>
+      <br><sub>Finds US-recalled products still on sale by running the recall photo through Google Lens.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/tanayvasishtha/Onhand-G2"><img src="https://raw.githubusercontent.com/tanayvasishtha/Onhand-G2/main/docs/lens.png" alt="Six Onhand lens screens on Even Realities G2"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/Onhand-G2">Onhand</a></strong>
+      <br><sub>A Google Sheet on Even Realities G2 glasses. Ask by voice in a client meeting, see the closest rows.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/tanayvasishtha/waterline"><img src="https://raw.githubusercontent.com/tanayvasishtha/waterline/main/shots/final_hancock_all_1440.png" alt="Waterline dashboard over held-out river camera windows"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/waterline">Waterline</a></strong>
+      <br><sub>Reads river gauges from USGS cameras with OpenCV 5 and flags when the official sensor drifts.</sub>
+    </td>
+  </tr>
+</table>
+
+## Start here
 
 | Project | What it does | Result |
-|---|---|---|
-| [**Provenance**](https://github.com/tanayvasishtha/provenance) | When a drug runs short, checks whether the substitute a pharmacist picks is made in the same plant, using a graph of FDA records. | For 14 of 18 drugs in shortage, the substitute with the most similar label shares a plant with the original. [Demo](https://youtu.be/jQsp9cDahSg) |
-| [**Reckon**](https://github.com/tanayvasishtha/Reckon) | Reviews duplicate-payment alerts before a payment run and dismisses the false ones with evidence, so finance teams read a short queue instead of thousands. | Precision 0.40 → 0.72 against a rules-only baseline on the same public ledgers. [Devpost](https://devpost.com/software/reckon) |
-| [**Farm Emergency Line**](https://github.com/tanayvasishtha/farm-emergency-line) | Voice first aid for rural Maharashtra. Say what happened in Marathi, Hindi or Kannada and hear what to do, plus the nearest hospital that can treat it. | Covers 15 emergencies. Medical text is fixed from national guidelines; no model writes advice. [Live](https://farm-emergency-line.onrender.com) · [Demo](https://youtu.be/FuI7I5Y7Hdk) |
-| [**Porch Ledger**](https://github.com/tanayvasishtha/porch-ledger) | Turns Ring doorbell events into visits you can read on Fire TV. Strands agents on Amazon Bedrock, MCP, AWS SAM. | About 60% fewer notifications than alerting on every event, across 1,200 scripted scenarios. Opened an [upstream pull request](https://github.com/AmazonAppDev/ring-api-helloworld/pull/42) with a tested example for the Ring API sample. |
-| [**Sidework**](https://github.com/tanayvasishtha/Sidework) | Splits a restaurant tip pool under federal tip law and pays staff the same night with PayPal Payouts. An agent proposes the split; a rules engine checks it to the cent. | [Live](https://sidework-0i01.onrender.com) |
-| [**Relisted**](https://github.com/tanayvasishtha/Relisted) | Finds US-recalled products still on sale by running the recall photo through Google Lens. | 1,716 store listings on 453 stores across 44 recalls. [Live](https://tanayvasishtha.github.io/Relisted/) |
+| --- | --- | --- |
+| **[Reckon](https://github.com/tanayvasishtha/Reckon)** | Reviews duplicate-payment alerts before a payment run and dismisses the false ones with evidence. Nothing posts automatically. | Precision **0.40 → 0.72** against a rules-only baseline on the same public ledgers. [Devpost](https://devpost.com/software/reckon) |
+| **[Provenance](https://github.com/tanayvasishtha/provenance)** | Graph of FDA labels, plants and import alerts, with an agent that answers only from it. | For **14 of 18** drugs in shortage, the similar-label substitute shares a plant with the original. [Demo](https://youtu.be/jQsp9cDahSg) · [Live](https://provenance-imzk.onrender.com) |
+| **[Farm Emergency Line](https://github.com/tanayvasishtha/farm-emergency-line)** | Hears the emergency, speaks fixed first-aid steps from national guidelines, points to the right hospital and 108. | **15** emergencies, **3** languages, **450** pre-recorded clips that play offline. [Demo](https://youtu.be/FuI7I5Y7Hdk) · [Live](https://farm-emergency-line.onrender.com) |
+| **[Porch Ledger](https://github.com/tanayvasishtha/porch-ledger)** | Joins Ring doorbell events into visits and shows them on Fire TV. Strands agents on Amazon Bedrock, MCP, AWS SAM. | About **60%** fewer notifications than alerting on every event, across 1,200 scripted scenarios. |
+| **[Sidework](https://github.com/tanayvasishtha/Sidework)** | An agent proposes the tip split; a rules engine checks it to the cent before PayPal pays anyone. | Any disagreement between the two blocks payment. [Live](https://sidework-0i01.onrender.com) |
+| **[Relisted](https://github.com/tanayvasishtha/Relisted)** | Google Lens on recall photos, Google Shopping India on product names, through SerpApi. | **1,716** store listings on **453** stores across 44 recalls. [Live](https://tanayvasishtha.github.io/Relisted/) |
+| **[Bowdle](https://github.com/tanayvasishtha/Bowdle)** | Multiplayer browser bow shooter: two crews of four, grapples, zip lines, bots, ranked play. | Server-authoritative netcode with prediction; Poki and CrazyGames builds. |
 
-More: [Onhand](https://github.com/tanayvasishtha/Onhand-G2) (a Google Sheet queried by voice on Even Realities G2 glasses), [Waterline](https://github.com/tanayvasishtha/waterline) (reads river gauges from USGS cameras with OpenCV 5 and flags sensor drift), [Bowdle](https://github.com/tanayvasishtha/Bowdle) (multiplayer browser bow shooter), [FileGizmo](https://filegizmo.com) (PDF and image tools that run in the browser, no uploads).
+## More to explore
 
-### Stack
+- **Agents and evaluation:** [jev-lab](https://github.com/tanayvasishtha/jev-lab) (four experiments stress-testing a typed-decision model, every number traced to a raw log), [Slither Me Jev](https://github.com/tanayvasishtha/Slither-Me-Jev) (eight snakes driven live by one model call per tick), [RetailMind](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-Workshop-2) (five-agent LangChain catalog assistant).
+- **Machine learning:** [Spot DeepFake](https://github.com/tanayvasishtha/Spot-DeepFake) (EfficientNetB0 deepfake detector), [Liar's Dice by self-play](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-workshop-1) (reinforcement learning in PyTorch), [BloomShield](https://github.com/tanayvasishtha/BloomShield) (YOLOv8 crop disease detection).
+- **Games:** [Grok Bot-Man](https://github.com/tanayvasishtha/Grok-Bot-Man) (third-person swing game in the browser), [The Notice Period](https://github.com/tanayvasishtha/The_Notice_Period) (satirical corporate career simulator).
+- **Interfaces:** [Ubuntu](https://github.com/tanayvasishtha/Ubuntu-Theme-Portfolio) and [macOS](https://github.com/tanayvasishtha/Mac-OS-Portfolio) portfolios, desktop operating systems rebuilt in the browser. [BasedMonitor](https://github.com/tanayvasishtha/Based-Monitor), a live geopolitics and markets dashboard.
 
-Python, TypeScript, React, FastAPI, Node. AWS (Lambda, Bedrock, DynamoDB), OpenAI API, OpenCV, FalkorDB, Postgres.
+## How I build
 
-### Elsewhere
+**Measure it. Say where it breaks. Keep a person on decisions that move money or touch health.**
 
-[X](https://x.com/TanayVasishtha) · [LinkedIn](https://linkedin.com/in/tanayvasishtha) · [YouTube](https://youtube.com/@TanayVasishtha) · tanayvasishtha@gmail.com
+Each project has a script that produces its own numbers, a section on its limits, and a human checkpoint before anything consequential happens: Reckon sends findings to a named approver, Sidework waits for the manager, and Farm Emergency Line never lets a model write medical advice.
+
+<details>
+<summary><strong>Browse every public project</strong></summary>
+
+### Agents and data
+
+- **[provenance](https://github.com/tanayvasishtha/provenance)**: Drug-shortage substitutes checked against shared manufacturing plants, FalkorDB and FDA records.
+- **[Reckon](https://github.com/tanayvasishtha/Reckon)**: Accounts payable exception agent for duplicate payments.
+- **[porch-ledger](https://github.com/tanayvasishtha/porch-ledger)**: Ring events into visits on Fire TV, Strands agents on Bedrock.
+- **[Relisted](https://github.com/tanayvasishtha/Relisted)**: Recalled products still on sale, found with Google Lens.
+- **[Onhand-G2](https://github.com/tanayvasishtha/Onhand-G2)**: Google Sheets by voice on smart glasses.
+- **[jev-lab](https://github.com/tanayvasishtha/jev-lab)**: Four experiments on a typed-decision model.
+- **[MastersUnion-x-AI-Builder-Workshop-2](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-Workshop-2)**: RetailMind, a five-agent catalog assistant with FastAPI.
+
+### Health and safety
+
+- **[farm-emergency-line](https://github.com/tanayvasishtha/farm-emergency-line)**: Voice first aid in Marathi, Hindi and Kannada.
+- **[waterline](https://github.com/tanayvasishtha/waterline)**: River gauge reading and sensor drift detection with OpenCV 5.
+- **[Spot-DeepFake](https://github.com/tanayvasishtha/Spot-DeepFake)**: Deepfake image and video detection.
+- **[BloomShield](https://github.com/tanayvasishtha/BloomShield)**: Crop disease detection with YOLOv8.
+
+### Finance
+
+- **[Sidework](https://github.com/tanayvasishtha/Sidework)**: Tip pool splits and same-night PayPal payouts.
+- **[StaBit](https://github.com/tanayvasishtha/StaBit)**: Bitcoin to Starknet swap widget.
+- **[Debtrix](https://github.com/tanayvasishtha/Debtrix)**: Debt tracking and payoff planning.
+- **[credit-score-advisor](https://github.com/tanayvasishtha/credit-score-advisor)**: Credit score improvement recommendations from an ML model.
+
+### Games
+
+- **[Bowdle](https://github.com/tanayvasishtha/Bowdle)**: Multiplayer browser bow shooter.
+- **[Grok-Bot-Man](https://github.com/tanayvasishtha/Grok-Bot-Man)**: Third-person swing game.
+- **[Slither-Me-Jev](https://github.com/tanayvasishtha/Slither-Me-Jev)**: Snake arena with model-driven opponents.
+- **[The_Notice_Period](https://github.com/tanayvasishtha/The_Notice_Period)**: Corporate career simulator.
+- **[Juggler-juggling-four-balls](https://github.com/tanayvasishtha/Juggler-juggling-four-balls)**: A juggling animation in Next.js.
+
+### AI apps
+
+- **[elis-openai-hackathon](https://github.com/tanayvasishtha/elis-openai-hackathon)**: Simplifies complex text with a locally run gpt-oss-20b.
+- **[Curate-Bang](https://github.com/tanayvasishtha/Curate-Bang)**: One idea into posts for several platforms.
+- **[Narravox](https://github.com/tanayvasishtha/Narravox)**: Interactive storytelling with Perplexity Sonar.
+- **[building-in-public-analyzer](https://github.com/tanayvasishtha/building-in-public-analyzer)**: Scores a builder's X and GitHub activity.
+- **[NovelSync](https://github.com/tanayvasishtha/NovelSync)**: Carbon footprint tracker.
+- **[Cosmic-Quest](https://github.com/tanayvasishtha/Cosmic-Quest)** and **[Cosmic-Crew](https://github.com/tanayvasishtha/Cosmic-Crew)**: Astronomy learning and stargazing communities.
+
+### Machine learning and data
+
+- **[MastersUnion-x-AI-Builder-workshop-1](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-workshop-1)**: Liar's Dice learned by self-play.
+- **[Machine-Learning-Projects-New-](https://github.com/tanayvasishtha/Machine-Learning-Projects-New-)**: Collected ML projects, one per folder.
+- **[datacamp-world-cup-2026](https://github.com/tanayvasishtha/datacamp-world-cup-2026)**: World Cup 2026 predictions.
+
+### Interfaces and small tools
+
+- **[Based-Monitor](https://github.com/tanayvasishtha/Based-Monitor)**: Live geopolitics and markets dashboard.
+- **[Ubuntu-Theme-Portfolio](https://github.com/tanayvasishtha/Ubuntu-Theme-Portfolio)**, **[Mac-OS-Portfolio](https://github.com/tanayvasishtha/Mac-OS-Portfolio)**, **[Portfolio-Website](https://github.com/tanayvasishtha/Portfolio-Website)**: Portfolios.
+- **[BasedCalc](https://github.com/tanayvasishtha/BasedCalc)**: Themeable calculator.
+- **[WeLoveQr](https://github.com/tanayvasishtha/WeLoveQr)**: QR code generator.
+- **[-WillYouBeMine](https://github.com/tanayvasishtha/-WillYouBeMine)**: A one-question Valentine's page.
+
+</details>
+
+<details>
+<summary><strong>Forks and older work</strong></summary>
+
+- [ring-api-helloworld](https://github.com/tanayvasishtha/ring-api-helloworld): fork of Amazon's Ring API sample, with an [open pull request](https://github.com/AmazonAppDev/ring-api-helloworld/pull/42) adding a tested Python media download example.
+- Coursework and early projects are [archived](https://github.com/tanayvasishtha?tab=repositories&type=archived).
+
+</details>
+
+---
+
+**Follow the builds:** [X / @TanayVasishtha](https://x.com/TanayVasishtha) · [All repositories](https://github.com/tanayvasishtha?tab=repositories) · tanayvasishtha@gmail.com
