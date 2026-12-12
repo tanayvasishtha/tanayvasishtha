@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. ls live: filegizmo.com, wobbleyard.com, volume-bang, speedbang, dark-mode-bang. cat stats.txt: FileGizmo 412 file tools that run in the browser; Wobbleyard 303 original browser games plus multiplayer party rooms; extensions 825 users on Chrome and Firefox, 5.0 stars for Volume Bang and SpeedBang; Reckon precision 0.40 to 0.72 on duplicate payments.">
+    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 412 file tools that run in the browser; Wobbleyard 303 original games plus multiplayer party rooms; extensions 825 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
   </picture>
 </p>
 
@@ -23,24 +23,55 @@
 
 ---
 
-Two products live on their own domains, three browser extensions on the Chrome Web Store and Firefox Add-ons, and a run of AI agent projects with published evals.
+Three products live on their own domains, three browser extensions on the Chrome Web Store and Firefox Add-ons, a self-learning Flappy Bird that reached 4.5 million views on X, and AI agents that have placed at four hackathons.
 
 ## Live products
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://filegizmo.com"><img src="assets/gallery/filegizmo.png" alt="FileGizmo home page: free file tools that keep your files private"></a>
       <br><strong><a href="https://filegizmo.com">FileGizmo</a></strong> · <a href="https://filegizmo.com">filegizmo.com</a>
       <br><sub><b>412 tools</b> for PDFs, images, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Astro, TypeScript.</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://wobbleyard.com"><img src="assets/gallery/wobbleyard.png" alt="Wobbleyard home page: pick a game, lose five minutes"></a>
       <br><strong><a href="https://wobbleyard.com">Wobbleyard</a></strong> · <a href="https://wobbleyard.com">wobbleyard.com</a>
       <br><sub><b>303 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://basedmonitor.com"><img src="assets/gallery/basedmonitor.png" alt="BasedMonitor news feed with stories sorted by source bias"></a>
+      <br><strong><a href="https://basedmonitor.com">BasedMonitor</a></strong> · <a href="https://basedmonitor.com">basedmonitor.com</a>
+      <br><sub>Live geopolitics and markets dashboard. Pulls news and OSINT from many outlets, labels each source's lean, and maps events on a 2D map and a 3D globe. TypeScript, MapLibre.</sub>
+    </td>
   </tr>
 </table>
+
+## Most viewed
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://x.com/TanayVasishtha/status/1957363146240545216"><img src="assets/gallery/flappy.png" alt="Neural network Flappy Bird at generation 4 with 750 birds alive and the network drawn beside them"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/Machine-Learning-Projects-New-/tree/main/Neural-Network-FlappyBird">Self-learning Flappy Bird</a></strong> · <a href="https://neural-net-flappybird.onrender.com/">play it</a> · <a href="https://x.com/TanayVasishtha/status/1957363146240545216">the post</a>
+      <br><sub>A neural network and a genetic algorithm, written from scratch in JavaScript. Each generation the best birds breed the next. The post reached <b>4.5M views, 5.2K likes and 1.7K bookmarks</b> on X.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tanaymacos.vercel.app"><img src="assets/gallery/macos.png" alt="macOS-style portfolio desktop with a welcome message"></a>
+      <br><strong><a href="https://github.com/tanayvasishtha/Mac-OS-Portfolio">macOS portfolio</a></strong> · <a href="https://tanaymacos.vercel.app">open it</a>
+      <br><sub>A portfolio that boots like a Mac: Finder, Safari, Terminal, Notes, Spotify and Minesweeper in animated windows. Its sibling, the <a href="https://github.com/tanayvasishtha/Ubuntu-Theme-Portfolio">Ubuntu portfolio</a>, is my most-starred repo.</sub>
+    </td>
+  </tr>
+</table>
+
+## Hackathons
+
+| Result | Hackathon | Project |
+| --- | --- | --- |
+| **1st place**, Track 2, cash prize | Syndicate by Maximor | [Reckon](https://devpost.com/software/reckon), an accounts payable exception agent |
+| **2nd place** | Hackonomics 2025 | [Debtrix](https://devpost.com/software/debtrix), debt payoff planning |
+| **3rd place** | AI Thon by FieldAssist | |
+| **Top 50** | Graph Hacks | |
 
 ## Browser extensions
 
@@ -111,7 +142,6 @@ Built at hackathons, each with a demo you can run or watch, a script that produc
 - **Agents and evaluation:** [jev-lab](https://github.com/tanayvasishtha/jev-lab) (four experiments stress-testing a typed-decision model, every number traced to a raw log), [Slither Me Jev](https://github.com/tanayvasishtha/Slither-Me-Jev) (eight snakes driven live by one model call per tick), [RetailMind](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-Workshop-2) (five-agent LangChain catalog assistant).
 - **Machine learning:** [Spot DeepFake](https://github.com/tanayvasishtha/Spot-DeepFake) (EfficientNetB0 deepfake detector), [Liar's Dice by self-play](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-workshop-1) (reinforcement learning in PyTorch), [BloomShield](https://github.com/tanayvasishtha/BloomShield) (YOLOv8 crop disease detection).
 - **Games:** [Grok Bot-Man](https://github.com/tanayvasishtha/Grok-Bot-Man) (third-person swing game in the browser), [The Notice Period](https://github.com/tanayvasishtha/The_Notice_Period) (satirical corporate career simulator).
-- **Interfaces:** [Ubuntu](https://github.com/tanayvasishtha/Ubuntu-Theme-Portfolio) and [macOS](https://github.com/tanayvasishtha/Mac-OS-Portfolio) portfolios, desktop operating systems rebuilt in the browser. [BasedMonitor](https://github.com/tanayvasishtha/Based-Monitor), a live geopolitics and markets dashboard.
 
 ## How I build
 
@@ -126,6 +156,7 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 
 - **[FileGizmo](https://filegizmo.com)**: 412 browser-only file tools.
 - **[Wobbleyard](https://wobbleyard.com)**: 303 original browser games and party rooms.
+- **[BasedMonitor](https://basedmonitor.com)** ([code](https://github.com/tanayvasishtha/Based-Monitor)): live geopolitics and markets dashboard.
 - **Volume Bang**, **SpeedBang**, **Dark Mode Bang**: browser extensions for Chrome and Firefox.
 
 ### Agents and data
@@ -172,12 +203,11 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 ### Machine learning and data
 
 - **[MastersUnion-x-AI-Builder-workshop-1](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-workshop-1)**: Liar's Dice learned by self-play.
-- **[Machine-Learning-Projects-New-](https://github.com/tanayvasishtha/Machine-Learning-Projects-New-)**: Collected ML projects, one per folder.
+- **[Machine-Learning-Projects-New-](https://github.com/tanayvasishtha/Machine-Learning-Projects-New-)**: Collected ML projects, including the self-learning Flappy Bird.
 - **[datacamp-world-cup-2026](https://github.com/tanayvasishtha/datacamp-world-cup-2026)**: World Cup 2026 predictions.
 
 ### Interfaces and small tools
 
-- **[Based-Monitor](https://github.com/tanayvasishtha/Based-Monitor)**: Live geopolitics and markets dashboard.
 - **[Ubuntu-Theme-Portfolio](https://github.com/tanayvasishtha/Ubuntu-Theme-Portfolio)**, **[Mac-OS-Portfolio](https://github.com/tanayvasishtha/Mac-OS-Portfolio)**, **[Portfolio-Website](https://github.com/tanayvasishtha/Portfolio-Website)**: Portfolios.
 - **[BasedCalc](https://github.com/tanayvasishtha/BasedCalc)**: Themeable calculator.
 - **[WeLoveQr](https://github.com/tanayvasishtha/WeLoveQr)**: QR code generator.
