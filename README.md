@@ -70,8 +70,8 @@ Three products live on their own domains, three browser extensions on the Chrome
 | --- | --- | --- |
 | **1st place**, Track 2, cash prize | Syndicate by Maximor | [Reckon](https://devpost.com/software/reckon), an accounts payable exception agent |
 | **2nd place** | Hackonomics 2025 | [Debtrix](https://devpost.com/software/debtrix), debt payoff planning |
-| **3rd place** | AI Thon by FieldAssist | |
-| **Top 50** | Graph Hacks | |
+| **3rd place** | AI Thon by FieldAssist | FAI Brilliance (private), part of FAI Atlas, a suite I built with LeanFlow and PinL2 to solve client problems and turn them into products |
+| **Top 50** | Graph Hacks by WeMakeDevs | [Provenance](https://github.com/tanayvasishtha/provenance), drug-shortage supply graph on FalkorDB |
 
 ## Browser extensions
 
