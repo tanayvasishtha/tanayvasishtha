@@ -2,16 +2,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build agents and tools for finance, healthcare and safety. ls shipped: provenance, reckon, farm-emergency-line, porch-ledger, sidework, relisted, onhand, waterline. cat results.txt: Reckon precision 0.40 to 0.72; Relisted found 1,716 listings of recalled products on 453 stores; Provenance, 14 of 18 similar-label substitutes share a plant with the drug in shortage; Farm Emergency Line, 15 emergencies in 3 languages.">
+    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. ls live: filegizmo.com, wobbleyard.com, volume-bang, speedbang, dark-mode-bang. cat stats.txt: FileGizmo 412 file tools that run in the browser; Wobbleyard 303 original browser games plus multiplayer party rooms; extensions 825 users on Chrome and Firefox, 5.0 stars for Volume Bang and SpeedBang; Reckon precision 0.40 to 0.72 on duplicate payments.">
   </picture>
 </p>
 
 <h1 align="center">Tanay Vasishtha</h1>
 
-<p align="center"><strong>I build agents and tools for finance, healthcare and safety.</strong></p>
+<p align="center"><strong>I build web products, browser extensions and AI agents.</strong></p>
 
 <p align="center">
-  AI agents · Payments · Health tech · Computer vision · Browser games
+  Web products · Browser extensions · AI agents · Browser games
 </p>
 
 <p align="center">
@@ -23,11 +23,39 @@
 
 ---
 
-Most of what I build starts from public data nobody has joined up yet: FDA plant records, recall notices, published payment ledgers, river cameras, doorbell events. I turn it into something a person can act on, then measure whether it works.
+Two products live on their own domains, three browser extensions on the Chrome Web Store and Firefox Add-ons, and a run of AI agent projects with published evals.
 
-Every project below has a demo you can run or watch, a script that produces its numbers, and a README that says where it falls short.
+## Live products
 
-## See it running
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://filegizmo.com"><img src="assets/gallery/filegizmo.png" alt="FileGizmo home page: free file tools that keep your files private"></a>
+      <br><strong><a href="https://filegizmo.com">FileGizmo</a></strong> · <a href="https://filegizmo.com">filegizmo.com</a>
+      <br><sub><b>412 tools</b> for PDFs, images, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Astro, TypeScript.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://wobbleyard.com"><img src="assets/gallery/wobbleyard.png" alt="Wobbleyard home page: pick a game, lose five minutes"></a>
+      <br><strong><a href="https://wobbleyard.com">Wobbleyard</a></strong> · <a href="https://wobbleyard.com">wobbleyard.com</a>
+      <br><sub><b>303 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
+    </td>
+  </tr>
+</table>
+
+## Browser extensions
+
+Published as Synthra Labs. User counts are what each store reports.
+
+| | Extension | What it does | Chrome | Firefox |
+| --- | --- | --- | --- | --- |
+| <img src="assets/icons/volume-bang.png" width="32" alt=""> | **Volume Bang** | Boosts tab audio up to 6x. | [87 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/volume-bang-premium-audio/ancjplaiedoominjbebhdgjipcgfbopl) | [594 users](https://addons.mozilla.org/firefox/addon/volume-bang-audio-booster/) |
+| <img src="assets/icons/speedbang.png" width="32" alt=""> | **SpeedBang** | Video speed from 0.25x to 16x on any site, with keyboard shortcuts and per-site memory. | [99 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/speedbang-multiplatform-v/kaacodjcoaepldmhnpgodhafbcmlkfgo) | [15 users](https://addons.mozilla.org/firefox/addon/speedbang-video-speed-booster/) |
+| <img src="assets/icons/dark-mode-bang.png" width="32" alt=""> | **Dark Mode Bang** | Dark mode for any website, skipping sites that are already dark. Adjustable intensity, per-site memory. | [29 users · ★ 3.7 (3)](https://chromewebstore.google.com/detail/dark-mode-bang-universal/hnnplkbhhlfopkkhfepdiljdbclfbpjh) | [1 user](https://addons.mozilla.org/firefox/addon/dark-mode-bang/) |
+
+## AI agents
+
+Built at hackathons, each with a demo you can run or watch, a script that produces its numbers, and a README that says where it falls short.
+
 
 <table>
   <tr>
@@ -66,7 +94,7 @@ Every project below has a demo you can run or watch, a script that produces its 
   </tr>
 </table>
 
-## Start here
+### Results
 
 | Project | What it does | Result |
 | --- | --- | --- |
@@ -87,12 +115,18 @@ Every project below has a demo you can run or watch, a script that produces its 
 
 ## How I build
 
-**Measure it. Say where it breaks. Keep a person on decisions that move money or touch health.**
+**Make privacy a property of the architecture. Measure it. Keep a person on decisions that move money or touch health.**
 
-Each project has a script that produces its own numbers, a section on its limits, and a human checkpoint before anything consequential happens: Reckon sends findings to a named approver, Sidework waits for the manager, and Farm Emergency Line never lets a model write medical advice.
+FileGizmo never uploads a file because the processing runs on your device, not because a policy says so. The agent projects each have a script that produces their numbers, a section on their limits, and a human checkpoint before anything consequential happens: Reckon sends findings to a named approver, Sidework waits for the manager, and Farm Emergency Line never lets a model write medical advice.
 
 <details>
 <summary><strong>Browse every public project</strong></summary>
+
+### Live products and extensions
+
+- **[FileGizmo](https://filegizmo.com)**: 412 browser-only file tools.
+- **[Wobbleyard](https://wobbleyard.com)**: 303 original browser games and party rooms.
+- **Volume Bang**, **SpeedBang**, **Dark Mode Bang**: browser extensions for Chrome and Firefox.
 
 ### Agents and data
 
