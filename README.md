@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 412 file tools that run in the browser; Wobbleyard 303 original games plus multiplayer party rooms; extensions 825 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
+    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 496 file tools that run in the browser; Wobbleyard 345 original games plus multiplayer party rooms; extensions 800 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
   </picture>
 </p>
 
@@ -32,12 +32,12 @@ Three products live on their own domains, three browser extensions on the Chrome
     <td width="33%" valign="top">
       <a href="https://filegizmo.com"><img src="assets/gallery/filegizmo.png" alt="FileGizmo home page: free file tools that keep your files private"></a>
       <br><strong><a href="https://filegizmo.com">FileGizmo</a></strong> · <a href="https://filegizmo.com">filegizmo.com</a>
-      <br><sub><b>412 tools</b> for PDFs, images, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Astro, TypeScript.</sub>
+      <br><sub><b>496 tools</b> for PDFs, images, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Its <a href="https://filegizmo.com/mcp/">MCP server</a> gives Claude and Cursor 183 of the tools, running locally. Astro, TypeScript.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://wobbleyard.com"><img src="assets/gallery/wobbleyard.png" alt="Wobbleyard home page: pick a game, lose five minutes"></a>
       <br><strong><a href="https://wobbleyard.com">Wobbleyard</a></strong> · <a href="https://wobbleyard.com">wobbleyard.com</a>
-      <br><sub><b>303 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
+      <br><sub><b>345 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://basedmonitor.com"><img src="assets/gallery/basedmonitor.png" alt="BasedMonitor news feed with stories sorted by source bias"></a>
@@ -79,9 +79,9 @@ Published as Synthra Labs. User counts are what each store reports.
 
 | | Extension | What it does | Chrome | Firefox |
 | --- | --- | --- | --- | --- |
-| <img src="assets/icons/volume-bang.png" width="32" alt=""> | **Volume Bang** | Boosts tab audio up to 6x. | [87 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/volume-bang-premium-audio/ancjplaiedoominjbebhdgjipcgfbopl) | [594 users](https://addons.mozilla.org/firefox/addon/volume-bang-audio-booster/) |
-| <img src="assets/icons/speedbang.png" width="32" alt=""> | **SpeedBang** | Video speed from 0.25x to 16x on any site, with keyboard shortcuts and per-site memory. | [99 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/speedbang-multiplatform-v/kaacodjcoaepldmhnpgodhafbcmlkfgo) | [15 users](https://addons.mozilla.org/firefox/addon/speedbang-video-speed-booster/) |
-| <img src="assets/icons/dark-mode-bang.png" width="32" alt=""> | **Dark Mode Bang** | Dark mode for any website, skipping sites that are already dark. Adjustable intensity, per-site memory. | [29 users · ★ 3.7 (3)](https://chromewebstore.google.com/detail/dark-mode-bang-universal/hnnplkbhhlfopkkhfepdiljdbclfbpjh) | [1 user](https://addons.mozilla.org/firefox/addon/dark-mode-bang/) |
+| <img src="assets/icons/volume-bang.png" width="32" alt=""> | **Volume Bang** | Boosts tab audio up to 6x. | [81 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/volume-bang-premium-audio/ancjplaiedoominjbebhdgjipcgfbopl) | [578 users](https://addons.mozilla.org/firefox/addon/volume-bang-audio-booster/) |
+| <img src="assets/icons/speedbang.png" width="32" alt=""> | **SpeedBang** | Video speed from 0.25x to 16x on any site, with keyboard shortcuts and per-site memory. | [96 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/speedbang-multiplatform-v/kaacodjcoaepldmhnpgodhafbcmlkfgo) | [14 users](https://addons.mozilla.org/firefox/addon/speedbang-video-speed-booster/) |
+| <img src="assets/icons/dark-mode-bang.png" width="32" alt=""> | **Dark Mode Bang** | Dark mode for any website, skipping sites that are already dark. Adjustable intensity, per-site memory. | [30 users · ★ 3.7 (3)](https://chromewebstore.google.com/detail/dark-mode-bang-universal/hnnplkbhhlfopkkhfepdiljdbclfbpjh) | [1 user](https://addons.mozilla.org/firefox/addon/dark-mode-bang/) |
 
 ## AI agents
 
@@ -98,7 +98,7 @@ Built at hackathons, each with a demo you can run or watch, a script that produc
     <td width="33%" valign="top">
       <a href="https://github.com/tanayvasishtha/farm-emergency-line"><img src="assets/gallery/farm-emergency-line.png" alt="Farm Emergency Line start screen in Marathi"></a>
       <br><strong><a href="https://github.com/tanayvasishtha/farm-emergency-line">Farm Emergency Line</a></strong>
-      <br><sub>Voice first aid in Marathi, Hindi and Kannada, with the nearest government hospital that can treat it.</sub>
+      <br><sub>Voice first aid in Marathi, Hindi, Kannada and English, with the nearest government hospital that can treat it.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/tanayvasishtha/Sidework"><img src="assets/gallery/sidework.png" alt="Sidework tip pool screen for one shift"></a>
@@ -130,8 +130,8 @@ Built at hackathons, each with a demo you can run or watch, a script that produc
 | Project | What it does | Result |
 | --- | --- | --- |
 | **[Reckon](https://github.com/tanayvasishtha/Reckon)** | Reviews duplicate-payment alerts before a payment run and dismisses the false ones with evidence. Nothing posts automatically. | Precision **0.40 → 0.72** against a rules-only baseline on the same public ledgers. [Devpost](https://devpost.com/software/reckon) |
-| **[Provenance](https://github.com/tanayvasishtha/provenance)** | Graph of FDA labels, plants and import alerts, with an agent that answers only from it. | For **14 of 18** drugs in shortage, the similar-label substitute shares a plant with the original. [Demo](https://youtu.be/jQsp9cDahSg) · [Live](https://provenance-imzk.onrender.com) |
-| **[Farm Emergency Line](https://github.com/tanayvasishtha/farm-emergency-line)** | Hears the emergency, speaks fixed first-aid steps from national guidelines, points to the right hospital and 108. | **15** emergencies, **3** languages, **450** pre-recorded clips that play offline. [Demo](https://youtu.be/FuI7I5Y7Hdk) · [Live](https://farm-emergency-line.onrender.com) |
+| **[Provenance](https://github.com/tanayvasishtha/provenance)** | Graph of FDA labels, plants and import alerts, with an agent that answers only from it. | For **14 of 18** drugs in shortage, the similar-label substitute shares a plant with the original. [Demo](https://youtu.be/jQsp9cDahSg) |
+| **[Farm Emergency Line](https://github.com/tanayvasishtha/farm-emergency-line)** | Hears the emergency, speaks fixed first-aid steps from national guidelines, points to the right hospital and 108. | **15** emergencies, **4** languages, **840+** recorded clips so the guidance plays offline. [Demo](https://youtu.be/FuI7I5Y7Hdk) · [Live](https://farm-emergency-line.onrender.com) |
 | **[Porch Ledger](https://github.com/tanayvasishtha/porch-ledger)** | Joins Ring doorbell events into visits and shows them on Fire TV. Strands agents on Amazon Bedrock, MCP, AWS SAM. | About **60%** fewer notifications than alerting on every event, across 1,200 scripted scenarios. |
 | **[Sidework](https://github.com/tanayvasishtha/Sidework)** | An agent proposes the tip split; a rules engine checks it to the cent before PayPal pays anyone. | Any disagreement between the two blocks payment. [Live](https://sidework-0i01.onrender.com) |
 | **[Relisted](https://github.com/tanayvasishtha/Relisted)** | Google Lens on recall photos, Google Shopping India on product names, through SerpApi. | **1,716** store listings on **453** stores across 44 recalls. [Live](https://tanayvasishtha.github.io/Relisted/) |
@@ -141,7 +141,7 @@ Built at hackathons, each with a demo you can run or watch, a script that produc
 
 - **Agents and evaluation:** [jev-lab](https://github.com/tanayvasishtha/jev-lab) (four experiments stress-testing a typed-decision model, every number traced to a raw log), [Slither Me Jev](https://github.com/tanayvasishtha/Slither-Me-Jev) (eight snakes driven live by one model call per tick), [RetailMind](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-Workshop-2) (five-agent LangChain catalog assistant).
 - **Machine learning:** [Spot DeepFake](https://github.com/tanayvasishtha/Spot-DeepFake) (EfficientNetB0 deepfake detector), [Liar's Dice by self-play](https://github.com/tanayvasishtha/MastersUnion-x-AI-Builder-workshop-1) (reinforcement learning in PyTorch), [BloomShield](https://github.com/tanayvasishtha/BloomShield) (YOLOv8 crop disease detection).
-- **Games:** [Grok Bot-Man](https://github.com/tanayvasishtha/Grok-Bot-Man) (third-person swing game in the browser), [The Notice Period](https://github.com/tanayvasishtha/The_Notice_Period) (satirical corporate career simulator).
+- **Games:** [Firebreak](https://firebreak.base44.app) (pixel wildfire rescue with a new daily run), [Grok Bot-Man](https://github.com/tanayvasishtha/Grok-Bot-Man) (third-person swing game in the browser), [The Notice Period](https://github.com/tanayvasishtha/The_Notice_Period) (satirical corporate career simulator).
 
 ## How I build
 
@@ -154,8 +154,8 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 
 ### Live products and extensions
 
-- **[FileGizmo](https://filegizmo.com)**: 412 browser-only file tools.
-- **[Wobbleyard](https://wobbleyard.com)**: 303 original browser games and party rooms.
+- **[FileGizmo](https://filegizmo.com)**: 496 file tools that run in the browser, and an MCP server with 183 of them.
+- **[Wobbleyard](https://wobbleyard.com)**: 345 original browser games and party rooms.
 - **[BasedMonitor](https://basedmonitor.com)** ([code](https://github.com/tanayvasishtha/Based-Monitor)): live geopolitics and markets dashboard.
 - **Volume Bang**, **SpeedBang**, **Dark Mode Bang**: browser extensions for Chrome and Firefox.
 
@@ -171,7 +171,7 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 
 ### Health and safety
 
-- **[farm-emergency-line](https://github.com/tanayvasishtha/farm-emergency-line)**: Voice first aid in Marathi, Hindi and Kannada.
+- **[farm-emergency-line](https://github.com/tanayvasishtha/farm-emergency-line)**: Voice first aid in Marathi, Hindi, Kannada and English.
 - **[waterline](https://github.com/tanayvasishtha/waterline)**: River gauge reading and sensor drift detection with OpenCV 5.
 - **[Spot-DeepFake](https://github.com/tanayvasishtha/Spot-DeepFake)**: Deepfake image and video detection.
 - **[BloomShield](https://github.com/tanayvasishtha/BloomShield)**: Crop disease detection with YOLOv8.
@@ -186,6 +186,7 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 ### Games
 
 - **[Bowdle](https://github.com/tanayvasishtha/Bowdle)**: Multiplayer browser bow shooter.
+- **[Firebreak](https://firebreak.base44.app)**: Pixel wildfire rescue with a daily run, built on Base44.
 - **[Grok-Bot-Man](https://github.com/tanayvasishtha/Grok-Bot-Man)**: Third-person swing game.
 - **[Slither-Me-Jev](https://github.com/tanayvasishtha/Slither-Me-Jev)**: Snake arena with model-driven opponents.
 - **[The_Notice_Period](https://github.com/tanayvasishtha/The_Notice_Period)**: Corporate career simulator.
