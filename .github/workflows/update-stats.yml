@@ -1,0 +1,35 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "23 3 * * 1,4" # Monday and Thursday, 08:53 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /README.md
+            /assets/banner-*.svg
+            /.github/scripts/
+          sparse-checkout-cone-mode: false
+      - name: Refresh numbers
+        run: python3 .github/scripts/update_stats.py
+      - name: Commit if anything changed
+        if: ${{ !cancelled() }}
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Update product and extension numbers"
+          git push -q
