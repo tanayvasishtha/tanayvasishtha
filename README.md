@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 515 file tools that run in the browser; Wobbleyard 365 original games plus multiplayer party rooms; extensions 804 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
+    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 516 file tools that run in the browser; Wobbleyard 375 original games plus multiplayer party rooms; extensions 804 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
   </picture>
 </p>
 
@@ -32,12 +32,12 @@ Three products live on their own domains, three browser extensions on the Chrome
     <td width="33%" valign="top">
       <a href="https://filegizmo.com"><img src="assets/gallery/filegizmo.png" alt="FileGizmo home page: free file tools that keep your files private"></a>
       <br><strong><a href="https://filegizmo.com">FileGizmo</a></strong> · <a href="https://filegizmo.com">filegizmo.com</a>
-      <br><sub><b>515 tools</b> for PDFs, images, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Its <a href="https://filegizmo.com/mcp/">MCP server</a> gives Claude and Cursor 197 tools, running locally. Astro, TypeScript.</sub>
+      <br><sub><b>516 tools</b> for PDFs, images, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Its <a href="https://filegizmo.com/mcp/">MCP server</a> gives Claude and Cursor 197 tools, running locally. Astro, TypeScript.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://wobbleyard.com"><img src="assets/gallery/wobbleyard.png" alt="Wobbleyard home page: pick a game, lose five minutes"></a>
       <br><strong><a href="https://wobbleyard.com">Wobbleyard</a></strong> · <a href="https://wobbleyard.com">wobbleyard.com</a>
-      <br><sub><b>365 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
+      <br><sub><b>375 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://basedmonitor.com"><img src="assets/gallery/basedmonitor.png" alt="BasedMonitor news feed with stories sorted by source bias"></a>
@@ -154,8 +154,8 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 
 ### Live products and extensions
 
-- **[FileGizmo](https://filegizmo.com)**: 515 file tools that run in the browser, and an MCP server with 197 tools.
-- **[Wobbleyard](https://wobbleyard.com)**: 365 original browser games and party rooms.
+- **[FileGizmo](https://filegizmo.com)**: 516 file tools that run in the browser, and an MCP server with 197 tools.
+- **[Wobbleyard](https://wobbleyard.com)**: 375 original browser games and party rooms.
 - **[BasedMonitor](https://basedmonitor.com)** ([code](https://github.com/tanayvasishtha/Based-Monitor)): live geopolitics and markets dashboard.
 - **Volume Bang**, **SpeedBang**, **Dark Mode Bang**: browser extensions for Chrome and Firefox.
 
