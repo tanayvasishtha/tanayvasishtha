@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 526 file tools that run in the browser; Wobbleyard 521 original games plus multiplayer party rooms; extensions 770 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
+    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 526 file tools that run in the browser; Wobbleyard 523 original games plus multiplayer party rooms; extensions 745 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
   </picture>
 </p>
 
@@ -30,14 +30,14 @@ Three products live on their own domains, three browser extensions on the Chrome
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://filegizmo.com"><img src="assets/gallery/filegizmo.png" alt="FileGizmo home page: free file tools that keep your files private"></a>
+      <a href="https://filegizmo.com"><img src="assets/gallery/filegizmo.png" alt="FileGizmo home page: a search box over columns of developer, data, image, PDF, video, text and calculator tools"></a>
       <br><strong><a href="https://filegizmo.com">FileGizmo</a></strong> · <a href="https://filegizmo.com">filegizmo.com</a>
-      <br><sub><b>526 tools</b> for PDFs, images, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Its <a href="https://filegizmo.com/mcp/">MCP server</a> gives Claude and Cursor 202 tools, running locally. Astro, TypeScript.</sub>
+      <br><sub><b>526 tools</b> for PDFs, images, videos, spreadsheets, text and developer formats. Everything runs in your browser with Web Workers and WebAssembly; files are never uploaded. No account, no watermark, installable, works offline after first load. Its <a href="https://filegizmo.com/mcp/">MCP server</a> gives Claude and Cursor 202 tools, running locally. Astro, TypeScript.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://wobbleyard.com"><img src="assets/gallery/wobbleyard.png" alt="Wobbleyard home page: pick a game, lose five minutes"></a>
+      <a href="https://wobbleyard.com"><img src="assets/gallery/wobbleyard.png" alt="Wobbleyard home page: a fan of illustrated game cards under the line Pick a game. Lose five minutes."></a>
       <br><strong><a href="https://wobbleyard.com">Wobbleyard</a></strong> · <a href="https://wobbleyard.com">wobbleyard.com</a>
-      <br><sub><b>521 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
+      <br><sub><b>523 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://basedmonitor.com"><img src="assets/gallery/basedmonitor.png" alt="BasedMonitor news feed with stories sorted by source bias"></a>
@@ -79,9 +79,9 @@ Published as Synthra Labs. User counts are what each store reports.
 
 | | Extension | What it does | Chrome | Firefox |
 | --- | --- | --- | --- | --- |
-| <img src="assets/icons/volume-bang.png" width="32" alt=""> | **Volume Bang** | Boosts tab audio up to 6x. | [82 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/volume-bang-premium-audio/ancjplaiedoominjbebhdgjipcgfbopl) | [555 users · ★ 5.0 (1)](https://addons.mozilla.org/firefox/addon/volume-bang-audio-booster/) |
-| <img src="assets/icons/speedbang.png" width="32" alt=""> | **SpeedBang** | Video speed from 0.25x to 16x on any site, with keyboard shortcuts and per-site memory. | [89 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/speedbang-multiplatform-v/kaacodjcoaepldmhnpgodhafbcmlkfgo) | [13 users](https://addons.mozilla.org/firefox/addon/speedbang-video-speed-booster/) |
-| <img src="assets/icons/dark-mode-bang.png" width="32" alt=""> | **Dark Mode Bang** | Dark mode for any website, skipping sites that are already dark. Adjustable intensity, per-site memory. | [30 users · ★ 3.7 (3)](https://chromewebstore.google.com/detail/dark-mode-bang-universal/hnnplkbhhlfopkkhfepdiljdbclfbpjh) | [1 user](https://addons.mozilla.org/firefox/addon/dark-mode-bang/) |
+| <img src="assets/icons/volume-bang.png" width="32" alt=""> | **Volume Bang** | Boosts tab audio up to 6x. | [79 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/volume-bang-premium-audio/ancjplaiedoominjbebhdgjipcgfbopl) | [540 users · ★ 5.0 (1)](https://addons.mozilla.org/firefox/addon/volume-bang-audio-booster/) |
+| <img src="assets/icons/speedbang.png" width="32" alt=""> | **SpeedBang** | Video speed from 0.25x to 16x on any site, with keyboard shortcuts and per-site memory. | [85 users · ★ 5.0 (2)](https://chromewebstore.google.com/detail/speedbang-multiplatform-v/kaacodjcoaepldmhnpgodhafbcmlkfgo) | [13 users](https://addons.mozilla.org/firefox/addon/speedbang-video-speed-booster/) |
+| <img src="assets/icons/dark-mode-bang.png" width="32" alt=""> | **Dark Mode Bang** | Dark mode for any website, skipping sites that are already dark. Adjustable intensity, per-site memory. | [27 users · ★ 3.7 (3)](https://chromewebstore.google.com/detail/dark-mode-bang-universal/hnnplkbhhlfopkkhfepdiljdbclfbpjh) | [1 user](https://addons.mozilla.org/firefox/addon/dark-mode-bang/) |
 
 ## AI agents
 
@@ -155,7 +155,7 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 ### Live products and extensions
 
 - **[FileGizmo](https://filegizmo.com)**: 526 file tools that run in the browser, and an MCP server with 202 tools.
-- **[Wobbleyard](https://wobbleyard.com)**: 521 original browser games and party rooms.
+- **[Wobbleyard](https://wobbleyard.com)**: 523 original browser games and party rooms.
 - **[BasedMonitor](https://basedmonitor.com)** ([code](https://github.com/tanayvasishtha/Based-Monitor)): live geopolitics and markets dashboard.
 - **Volume Bang**, **SpeedBang**, **Dark Mode Bang**: browser extensions for Chrome and Firefox.
 

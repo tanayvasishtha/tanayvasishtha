@@ -20,7 +20,7 @@ FIREFOX = "https://addons.mozilla.org/firefox/addon/"
 
 # name: (page, pattern on the page text, [(file, pattern around the number)])
 PRODUCTS = {
-    "FileGizmo tools": ("https://filegizmo.com/", r"Search all (\d+) tools", [
+    "FileGizmo tools": ("https://filegizmo.com/", r"(\d+) tools for PDFs", [
         (README, r"(FileGizmo )\d+( file tools)"),
         (README, r"(<b>)\d+( tools</b>)"),
         (README, r"(filegizmo\.com\)\*\*: )\d+( file tools)"),
