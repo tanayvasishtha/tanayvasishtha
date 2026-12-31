@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 526 file tools that run in the browser; Wobbleyard 523 original games plus multiplayer party rooms; extensions 745 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
+    <img src="assets/banner-dark.svg" width="960" alt="Animated terminal. whoami: Tanay Vasishtha, I build web products, browser extensions and AI agents. Live: filegizmo.com, wobbleyard.com, basedmonitor.com, Volume Bang, SpeedBang, Dark Mode Bang. Stats: FileGizmo 526 file tools that run in the browser; Wobbleyard 524 original games plus multiplayer party rooms; extensions 745 users on Chrome and Firefox; self-learning Flappy Bird 4.5 million views on X; hackathons 1st Syndicate, 2nd Hackonomics, 3rd AI Thon, top 50 Graph Hacks.">
   </picture>
 </p>
 
@@ -37,7 +37,7 @@ Three products live on their own domains, three browser extensions on the Chrome
     <td width="33%" valign="top">
       <a href="https://wobbleyard.com"><img src="assets/gallery/wobbleyard.png" alt="Wobbleyard home page: a fan of illustrated game cards under the line Pick a game. Lose five minutes."></a>
       <br><strong><a href="https://wobbleyard.com">Wobbleyard</a></strong> · <a href="https://wobbleyard.com">wobbleyard.com</a>
-      <br><sub><b>523 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
+      <br><sub><b>524 original games</b> that play on a phone or laptop with no download or sign-up, plus multiplayer party rooms you share with a link. Astro, React, Colyseus.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://basedmonitor.com"><img src="assets/gallery/basedmonitor.png" alt="BasedMonitor news feed with stories sorted by source bias"></a>
@@ -155,7 +155,7 @@ FileGizmo never uploads a file because the processing runs on your device, not b
 ### Live products and extensions
 
 - **[FileGizmo](https://filegizmo.com)**: 526 file tools that run in the browser, and an MCP server with 202 tools.
-- **[Wobbleyard](https://wobbleyard.com)**: 523 original browser games and party rooms.
+- **[Wobbleyard](https://wobbleyard.com)**: 524 original browser games and party rooms.
 - **[BasedMonitor](https://basedmonitor.com)** ([code](https://github.com/tanayvasishtha/Based-Monitor)): live geopolitics and markets dashboard.
 - **Volume Bang**, **SpeedBang**, **Dark Mode Bang**: browser extensions for Chrome and Firefox.
 
