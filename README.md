@@ -73,6 +73,13 @@ Three products live on their own domains, three browser extensions on the Chrome
 | **3rd place** | AI Thon by FieldAssist | FAI Brilliance (private), part of FAI Atlas, a suite I built with LeanFlow and PinL2 to solve client problems and turn them into products |
 | **Top 50** | Graph Hacks by WeMakeDevs | [Provenance](https://github.com/tanayvasishtha/provenance), drug-shortage supply graph on FalkorDB |
 
+## 2026 in numbers
+
+| Contributions | New repos | Longest streak | Busiest month |
+| :---: | :---: | :---: | :---: |
+| **6,678** | **39** | **33 days** | **October** |
+| up from 738 in 2025 | 21 of them public | in a row | 2,027 contributions |
+
 ## Browser extensions
 
 Published as Synthra Labs. User counts are what each store reports.
